@@ -1,87 +1,169 @@
-version: 1
+version: 2
 root: /Users/frank/my-skills
-created: 2026-05-02
+updated: 2026-05-02
 policy:
-  purpose: "Personal archive for locally made or customized skills."
+  purpose: "Personal archive for the 15 skills Frank chose to keep."
   source_of_truth: /Users/frank/my-skills/skills
   runtime_dirs:
     - /Users/frank/.agents/skills
-    - /Users/frank/.codex/skills
     - /Users/frank/.claude/skills
+    - /Users/frank/.codex/skills
     - /Users/frank/.config/opencode/skills
     - /Users/frank/.config/goose/skills
     - /Users/frank/.config/crush/skills
-  notes:
-    - "Plugin cache skills are not archived here by default."
-    - "Large generated framework bundles are tracked as candidates, not copied wholesale."
+  backup_rule: "Only sync skills listed here. Preserve archive-only skills when source_paths is empty."
 
 skills:
+  darwin-skill:
+    status: active
+    category: skill-quality
+    saved_path: skills/darwin-skill
+    source_paths:
+      - /Users/frank/.agents/skills/darwin-skill
+    note: "Skill quality review and optimization workflow."
+
+  diagnose:
+    status: active
+    category: engineering
+    saved_path: skills/diagnose
+    source_paths:
+      - /Users/frank/.agents/skills/diagnose
+      - /Users/frank/.claude/skills/diagnose
+    note: "Disciplined diagnosis loop for bugs and regressions."
+
+  diary:
+    status: active
+    category: obsidian
+    saved_path: skills/diary
+    source_paths: []
+    note: "Archive-only copy. No matching runtime source path was detected during refresh."
+
   factory-inbox:
     status: active
-    category: workflow
+    category: obsidian
     saved_path: skills/factory-inbox
     source_paths:
       - /Users/frank/.agents/skills/factory-inbox
-    note: "Factory/Obsidian inbox workflow."
+    note: "Factory material inbox workflow."
 
-  graphify:
+  gpt-image-2:
     status: active
-    category: knowledge-graph
-    saved_path: skills/graphify
+    category: image-generation
+    saved_path: skills/gpt-image-2
     source_paths:
-      - /Users/frank/.config/opencode/skills/graphify
-    note: "OpenCode graph generation skill."
+      - /Users/frank/.agents/skills/gpt-image-2
+    note: "4sapi GPT image generation workflow."
 
-  newtype:
+  grill-me:
     status: active
-    category: content
-    saved_path: skills/newtype
+    category: planning
+    saved_path: skills/grill-me
     source_paths:
-      - /Users/frank/.codex/skills/newtype
-      - /Users/frank/.config/goose/skills/newtype
-    note: "Saved from Codex copy; Goose has another runtime copy."
+      - /Users/frank/.agents/skills/grill-me
+      - /Users/frank/.claude/skills/grill-me
+    note: "Question-driven plan stress test."
 
-  nblm-auth-refresh:
+  grill-with-docs:
     status: active
-    category: auth
-    saved_path: skills/nblm-auth-refresh
+    category: planning
+    saved_path: skills/grill-with-docs
     source_paths:
-      - /Users/frank/.agents/skills/nblm-auth-refresh
-    note: "NotebookLM/Chrome cookie auth refresh workflow."
+      - /Users/frank/.agents/skills/grill-with-docs
+      - /Users/frank/.claude/skills/grill-with-docs
+    note: "Plan stress test using project docs and domain language."
 
-  lark-suite:
+  improve-codebase-architecture:
     status: active
-    category: lark
-    saved_path: "skills/lark-*"
+    category: engineering
+    saved_path: skills/improve-codebase-architecture
     source_paths:
-      - /Users/frank/.agents/skills/lark-base
-      - /Users/frank/.agents/skills/lark-calendar
-      - /Users/frank/.agents/skills/lark-contact
-      - /Users/frank/.agents/skills/lark-doc
-      - /Users/frank/.agents/skills/lark-drive
-      - /Users/frank/.agents/skills/lark-event
-      - /Users/frank/.agents/skills/lark-im
-      - /Users/frank/.agents/skills/lark-mail
-      - /Users/frank/.agents/skills/lark-minutes
-      - /Users/frank/.agents/skills/lark-openapi-explorer
-      - /Users/frank/.agents/skills/lark-shared
-      - /Users/frank/.agents/skills/lark-sheets
-      - /Users/frank/.agents/skills/lark-skill-maker
-      - /Users/frank/.agents/skills/lark-task
-      - /Users/frank/.agents/skills/lark-vc
-      - /Users/frank/.agents/skills/lark-whiteboard
-      - /Users/frank/.agents/skills/lark-wiki
-      - /Users/frank/.agents/skills/lark-workflow-meeting-summary
-      - /Users/frank/.agents/skills/lark-workflow-standup-report
-    note: "Local Lark CLI suite. Kept together because the skills share CLI assumptions."
+      - /Users/frank/.agents/skills/improve-codebase-architecture
+      - /Users/frank/.claude/skills/improve-codebase-architecture
+    note: "Architecture improvement and refactoring opportunity workflow."
 
-candidates_not_copied:
-  claude_gstack:
-    path: /Users/frank/.claude/skills/gstack
-    reason: "Large generated/framework bundle; copy individual sub-skills only when you want to preserve them as personal skills."
-  claude_top_level_gstack_skills:
-    path: /Users/frank/.claude/skills
-    reason: "Many appear generated from gstack templates; not copied by default to keep the archive focused."
-  codex_system_skills:
-    path: /Users/frank/.codex/skills/.system
-    reason: "System-provided skills; not personal."
+  setup-matt-pocock-skills:
+    status: active
+    category: engineering
+    saved_path: skills/setup-matt-pocock-skills
+    source_paths:
+      - /Users/frank/.agents/skills/setup-matt-pocock-skills
+      - /Users/frank/.claude/skills/setup-matt-pocock-skills
+    note: "Repo setup for the engineering skill suite."
+
+  tdd:
+    status: active
+    category: engineering
+    saved_path: skills/tdd
+    source_paths:
+      - /Users/frank/.agents/skills/tdd
+      - /Users/frank/.claude/skills/tdd
+    note: "Test-driven development workflow."
+
+  to-issues:
+    status: active
+    category: engineering
+    saved_path: skills/to-issues
+    source_paths:
+      - /Users/frank/.agents/skills/to-issues
+      - /Users/frank/.claude/skills/to-issues
+    note: "Convert plans/specs into implementation issues."
+
+  to-prd:
+    status: active
+    category: product
+    saved_path: skills/to-prd
+    source_paths:
+      - /Users/frank/.agents/skills/to-prd
+      - /Users/frank/.claude/skills/to-prd
+    note: "Turn current context into a PRD."
+
+  triage:
+    status: active
+    category: engineering
+    saved_path: skills/triage
+    source_paths:
+      - /Users/frank/.agents/skills/triage
+      - /Users/frank/.claude/skills/triage
+    note: "Issue triage workflow."
+
+  write-a-skill:
+    status: active
+    category: skill-authoring
+    saved_path: skills/write-a-skill
+    source_paths:
+      - /Users/frank/.agents/skills/write-a-skill
+      - /Users/frank/.claude/skills/write-a-skill
+    note: "Create new skills with proper structure."
+
+  zoom-out:
+    status: active
+    category: engineering
+    saved_path: skills/zoom-out
+    source_paths:
+      - /Users/frank/.agents/skills/zoom-out
+      - /Users/frank/.claude/skills/zoom-out
+    note: "Higher-level codebase map request."
+
+removed_from_archive:
+  - graphify
+  - lark-base
+  - lark-calendar
+  - lark-contact
+  - lark-doc
+  - lark-drive
+  - lark-event
+  - lark-im
+  - lark-mail
+  - lark-minutes
+  - lark-openapi-explorer
+  - lark-shared
+  - lark-sheets
+  - lark-skill-maker
+  - lark-task
+  - lark-vc
+  - lark-whiteboard
+  - lark-wiki
+  - lark-workflow-meeting-summary
+  - lark-workflow-standup-report
+  - nblm-auth-refresh
+  - newtype

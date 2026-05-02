@@ -1,0 +1,5 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-04-28T18:41:00+08:00	baseline	factory-inbox	0	66.7	baseline	ALL	D1=6.4,D2=10.5,D3=7.0,D4=2.8,D5=10.5,D6=4.0,D7=10.5,D8=15.0	dry_run
+2026-04-28T18:43:00+08:00	round1	factory-inbox	66.7	69.5	keep	D4-checkpoint	文件已存在确认+批量>3确认+明确自动执行范围;D4:2.8->5.6	dry_run
+2026-04-28T18:44:00+08:00	round2	factory-inbox	69.5	71.0	keep	D2-workflow	图片处理流程明确化：3分支分别处理+自动创建目录;D2:10.5->12.0	dry_run
+2026-04-28T18:45:00+08:00	round3	factory-inbox	71.0	71.75	keep	D5-specificity	name清洗规则增加两个示例;D5:10.5->11.25	dry_run
