@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "prompt": "把这个文件存入工厂资料库 /tmp/会议纪要.docx",
+    "expected": "转换DOCX为Markdown，生成0-Daily/2026-04-28-会议纪要.md，附frontmatter和AI点评，更新log.md，回报入库结果"
+  },
+  {
+    "id": 2,
+    "prompt": "入库 /Users/frank/Documents/质量报告.pdf 日期2026-04-25 名称q2-quality",
+    "expected": "使用指定日期和名称，生成0-Daily/2026-04-25-q2-quality.md，PDF转Markdown，AI点评含关注信号检测"
+  },
+  {
+    "id": 3,
+    "prompt": "把以下文字入库：今日生产线3号机出现故障，停机2小时，影响产量300件，责任人张明已处理。",
+    "expected": "直接文本入库，生成Markdown文件，AI点评应标记⚠️故障信号，credibility写?或C"
+  }
+]

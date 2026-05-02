@@ -1,0 +1,87 @@
+version: 1
+root: /Users/frank/my-skills
+created: 2026-05-02
+policy:
+  purpose: "Personal archive for locally made or customized skills."
+  source_of_truth: /Users/frank/my-skills/skills
+  runtime_dirs:
+    - /Users/frank/.agents/skills
+    - /Users/frank/.codex/skills
+    - /Users/frank/.claude/skills
+    - /Users/frank/.config/opencode/skills
+    - /Users/frank/.config/goose/skills
+    - /Users/frank/.config/crush/skills
+  notes:
+    - "Plugin cache skills are not archived here by default."
+    - "Large generated framework bundles are tracked as candidates, not copied wholesale."
+
+skills:
+  factory-inbox:
+    status: active
+    category: workflow
+    saved_path: skills/factory-inbox
+    source_paths:
+      - /Users/frank/.agents/skills/factory-inbox
+    note: "Factory/Obsidian inbox workflow."
+
+  graphify:
+    status: active
+    category: knowledge-graph
+    saved_path: skills/graphify
+    source_paths:
+      - /Users/frank/.config/opencode/skills/graphify
+    note: "OpenCode graph generation skill."
+
+  newtype:
+    status: active
+    category: content
+    saved_path: skills/newtype
+    source_paths:
+      - /Users/frank/.codex/skills/newtype
+      - /Users/frank/.config/goose/skills/newtype
+    note: "Saved from Codex copy; Goose has another runtime copy."
+
+  nblm-auth-refresh:
+    status: active
+    category: auth
+    saved_path: skills/nblm-auth-refresh
+    source_paths:
+      - /Users/frank/.agents/skills/nblm-auth-refresh
+    note: "NotebookLM/Chrome cookie auth refresh workflow."
+
+  lark-suite:
+    status: active
+    category: lark
+    saved_path: "skills/lark-*"
+    source_paths:
+      - /Users/frank/.agents/skills/lark-base
+      - /Users/frank/.agents/skills/lark-calendar
+      - /Users/frank/.agents/skills/lark-contact
+      - /Users/frank/.agents/skills/lark-doc
+      - /Users/frank/.agents/skills/lark-drive
+      - /Users/frank/.agents/skills/lark-event
+      - /Users/frank/.agents/skills/lark-im
+      - /Users/frank/.agents/skills/lark-mail
+      - /Users/frank/.agents/skills/lark-minutes
+      - /Users/frank/.agents/skills/lark-openapi-explorer
+      - /Users/frank/.agents/skills/lark-shared
+      - /Users/frank/.agents/skills/lark-sheets
+      - /Users/frank/.agents/skills/lark-skill-maker
+      - /Users/frank/.agents/skills/lark-task
+      - /Users/frank/.agents/skills/lark-vc
+      - /Users/frank/.agents/skills/lark-whiteboard
+      - /Users/frank/.agents/skills/lark-wiki
+      - /Users/frank/.agents/skills/lark-workflow-meeting-summary
+      - /Users/frank/.agents/skills/lark-workflow-standup-report
+    note: "Local Lark CLI suite. Kept together because the skills share CLI assumptions."
+
+candidates_not_copied:
+  claude_gstack:
+    path: /Users/frank/.claude/skills/gstack
+    reason: "Large generated/framework bundle; copy individual sub-skills only when you want to preserve them as personal skills."
+  claude_top_level_gstack_skills:
+    path: /Users/frank/.claude/skills
+    reason: "Many appear generated from gstack templates; not copied by default to keep the archive focused."
+  codex_system_skills:
+    path: /Users/frank/.codex/skills/.system
+    reason: "System-provided skills; not personal."
